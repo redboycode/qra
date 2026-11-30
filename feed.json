@@ -1,6 +1,12 @@
 {
-  "generated_at": "2026-11-30T03:54:47.565507+00:00",
+  "generated_at": "2026-11-30T14:51:47.982053+00:00",
   "items": [
+    {
+      "title": "Beyond Parquet: What five formats tell us about the future of columnar storage",
+      "link": "https://www.gresearch.com/news/beyond-parquet-what-five-formats-tell-us-about-the-future-of-columnar-storage/",
+      "source": "G-Research",
+      "published": "2026-11-30T10:24:28+00:00"
+    },
     {
       "title": "G-Research 2026 PhD prize winners: Carnegie Mellon University",
       "link": "https://www.gresearch.com/news/g-research-2026-phd-prize-winners-carnegie-mellon-university/",
@@ -3348,12 +3354,6 @@
       "link": "https://www.gresearch.com/news/the-search-for-universal-storage/",
       "source": "G-Research",
       "published": "2023-02-15T15:21:05+00:00"
-    },
-    {
-      "title": "G-Research Quant Finance Workshop, Aarhus",
-      "link": "https://www.gresearch.com/news/g-research-quant-finance-workshop-aarhus/",
-      "source": "G-Research",
-      "published": "2023-02-13T12:45:05+00:00"
     },
     {
       "title": "Spline Data Announces Launch of Its First Quantitative Municipal Bond Curve Pricing Solutions",
