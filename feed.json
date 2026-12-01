@@ -1,11 +1,23 @@
 {
-  "generated_at": "2026-11-30T14:51:47.982053+00:00",
+  "generated_at": "2026-12-01T05:27:42.391486+00:00",
   "items": [
+    {
+      "title": "Over Coffee With Product Manager Emily Fuhrman",
+      "link": "https://www.twosigma.com/articles/over-coffee-with-product-manager-emily-fuhrman/",
+      "source": "Two Sigma",
+      "published": "2026-11-30T20:48:30+00:00"
+    },
     {
       "title": "Beyond Parquet: What five formats tell us about the future of columnar storage",
       "link": "https://www.gresearch.com/news/beyond-parquet-what-five-formats-tell-us-about-the-future-of-columnar-storage/",
       "source": "G-Research",
       "published": "2026-11-30T10:24:28+00:00"
+    },
+    {
+      "title": "Why Zizhang Hu joined Optiver’s Medium Frequency Strategies team",
+      "link": "https://www.optiver.com/insights/technology-blog/why-zizhang-hu-joined-optivers-medium-frequency-strategies-team/",
+      "source": "Optiver",
+      "published": "2026-11-30T00:00:00+00:00"
     },
     {
       "title": "G-Research 2026 PhD prize winners: Carnegie Mellon University",
@@ -4578,12 +4590,6 @@
       "link": "https://www.twosigma.com/articles/beakerx-for-pydata-nyc/",
       "source": "Two Sigma",
       "published": "2017-11-28T19:08:59+00:00"
-    },
-    {
-      "title": "Forecasting Inflation like a Data Scientist",
-      "link": "https://www.twosigma.com/articles/forecasting-inflation-like-a-data-scientist/",
-      "source": "Two Sigma",
-      "published": "2017-11-21T19:12:21+00:00"
     },
     {
       "title": "Does batch size matter?",
