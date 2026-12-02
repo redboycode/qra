@@ -1,6 +1,24 @@
 {
-  "generated_at": "2026-12-01T05:27:42.391486+00:00",
+  "generated_at": "2026-12-02T01:03:30.952797+00:00",
   "items": [
+    {
+      "title": "Puzzle: 20/20 Hindsight",
+      "link": "https://www.twosigma.com/articles/puzzle-20-20-hindsight/",
+      "source": "Two Sigma",
+      "published": "2026-12-01T15:14:47+00:00"
+    },
+    {
+      "title": "Ask Tower Anything: Questions and Answers for Quants, Engineers and Other Prospective Employees",
+      "link": "https://tower-research.com/ask-tower-anything-questions-and-answers-for-quants-engineers-and-other-prospective-employees/",
+      "source": "Tower Research",
+      "published": "2026-12-01T14:48:00+00:00"
+    },
+    {
+      "title": "G-Research October 2026 grant winners",
+      "link": "https://www.gresearch.com/news/g-research-october-2026-grant-winners/",
+      "source": "G-Research",
+      "published": "2026-12-01T10:23:47+00:00"
+    },
     {
       "title": "Over Coffee With Product Manager Emily Fuhrman",
       "link": "https://www.twosigma.com/articles/over-coffee-with-product-manager-emily-fuhrman/",
@@ -122,12 +140,6 @@
       "published": "2026-11-02T00:00:00+00:00"
     },
     {
-      "title": "Puzzle: 20/20 Hindsight",
-      "link": "https://www.twosigma.com/articles/puzzle-20-20-hindsight/",
-      "source": "Two Sigma",
-      "published": "2026-10-30T15:14:47+00:00"
-    },
-    {
       "title": "Puzzle: Common Scents",
       "link": "https://www.twosigma.com/articles/puzzle-common-scents/",
       "source": "Two Sigma",
@@ -218,15 +230,15 @@
       "published": "2026-10-12T13:00:57+00:00"
     },
     {
-      "title": "Building and testing a config management orchestrator for Windows",
-      "link": "https://blog.janestreet.com/config-management-orchestrator-for-windows/",
-      "source": "Jane Street",
-      "published": "2026-10-06T00:00:00+00:00"
-    },
-    {
       "title": "The trading problem: why market data is a deep learning challenge",
       "link": "https://www.optiver.com/insights/technology-blog/why-market-data-is-a-deep-learning-challenge/",
       "source": "Optiver",
+      "published": "2026-10-06T00:00:00+00:00"
+    },
+    {
+      "title": "Building and testing a config management orchestrator for Windows",
+      "link": "https://blog.janestreet.com/config-management-orchestrator-for-windows/",
+      "source": "Jane Street",
       "published": "2026-10-06T00:00:00+00:00"
     },
     {
@@ -996,12 +1008,6 @@
       "link": "https://www.optiver.com/insights/technology-blog/platform-engineering-end-to-end/",
       "source": "Optiver",
       "published": "2026-05-06T00:00:00+00:00"
-    },
-    {
-      "title": "Ask Tower Anything: Questions and Answers for Quants, Engineers and Other Prospective Employees",
-      "link": "https://tower-research.com/ask-tower-anything-questions-and-answers-for-quants-engineers-and-other-prospective-employees/",
-      "source": "Tower Research",
-      "published": "2026-05-05T18:48:00+00:00"
     },
     {
       "title": "Building visibility into a CI platform",
@@ -3360,12 +3366,6 @@
       "link": "https://www.gresearch.com/news/g-research-coding-challenge-with-hired/",
       "source": "G-Research",
       "published": "2023-02-27T07:44:05+00:00"
-    },
-    {
-      "title": "The search for universal storage",
-      "link": "https://www.gresearch.com/news/the-search-for-universal-storage/",
-      "source": "G-Research",
-      "published": "2023-02-15T15:21:05+00:00"
     },
     {
       "title": "Spline Data Announces Launch of Its First Quantitative Municipal Bond Curve Pricing Solutions",
