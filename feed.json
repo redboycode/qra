@@ -1,6 +1,12 @@
 {
-  "generated_at": "2026-12-09T23:01:48.314566+00:00",
+  "generated_at": "2026-12-10T12:45:35.610526+00:00",
   "items": [
+    {
+      "title": "We're building a new ML compilers team at Jane Street, and we're hiring!",
+      "link": "https://blog.janestreet.com/ml-compilers-at-js/",
+      "source": "Jane Street",
+      "published": "2026-12-09T00:00:00+00:00"
+    },
     {
       "title": "Scaling Intelligence with Actors",
       "link": "https://www.meninderpurewal.com/writing/2026/12/06/scaling-intelligence-actors.html",
