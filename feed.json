@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T12:45:35.610526+00:00",
+  "generated_at": "2026-12-11T06:22:02.834901+00:00",
   "items": [
     {
       "title": "We're building a new ML compilers team at Jane Street, and we're hiring!",
@@ -272,6 +272,12 @@
       "published": "2026-10-12T13:00:57+00:00"
     },
     {
+      "title": "Building and testing a config management orchestrator for Windows",
+      "link": "https://blog.janestreet.com/config-management-orchestrator-for-windows/",
+      "source": "Jane Street",
+      "published": "2026-10-06T00:00:00+00:00"
+    },
+    {
       "title": "The trading problem: why market data is a deep learning challenge",
       "link": "https://www.optiver.com/insights/technology-blog/why-market-data-is-a-deep-learning-challenge/",
       "source": "Optiver",
@@ -281,12 +287,6 @@
       "title": "The trading problem: why market data is a deep learning challenge",
       "link": "https://www.optiver.com/in-exchange/why-market-data-is-a-deep-learning-challenge/",
       "source": "Optiver",
-      "published": "2026-10-06T00:00:00+00:00"
-    },
-    {
-      "title": "Building and testing a config management orchestrator for Windows",
-      "link": "https://blog.janestreet.com/config-management-orchestrator-for-windows/",
-      "source": "Jane Street",
       "published": "2026-10-06T00:00:00+00:00"
     },
     {
