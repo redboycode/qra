@@ -1,6 +1,18 @@
 {
-  "generated_at": "2026-12-13T22:32:00.424837+00:00",
+  "generated_at": "2026-12-14T10:26:09.091219+00:00",
   "items": [
+    {
+      "title": "How Actor Storage Works",
+      "link": "https://www.meninderpurewal.com/writing/2026/12/13/how-actor-storage-works.html",
+      "source": "Mike Purewal",
+      "published": "2026-12-13T00:00:00+00:00"
+    },
+    {
+      "title": "What You Don’t See",
+      "link": "https://www.meninderpurewal.com/writing/2026/12/12/what-you-dont-see.html",
+      "source": "Mike Purewal",
+      "published": "2026-12-12T00:00:00+00:00"
+    },
     {
       "title": "We're building a new ML compilers team at Jane Street, and we're hiring!",
       "link": "https://blog.janestreet.com/ml-compilers-at-js/",
