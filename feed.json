@@ -1,6 +1,12 @@
 {
-  "generated_at": "2026-12-23T06:58:07.372369+00:00",
+  "generated_at": "2026-12-23T14:42:40.968148+00:00",
   "items": [
+    {
+      "title": "Reflections on NeurIPS 2026 in Sydney",
+      "link": "https://www.imc.com/us/articles/reflections-on-neurips-2026-in-sydney",
+      "source": "IMC",
+      "published": "2026-12-23T14:42:40.818473+00:00"
+    },
     {
       "title": "Announcing Chronon: A High-Performance Sampling Profiler",
       "link": "https://www.hudsonrivertrading.com/hrtbeat/announcing-chronon/",
