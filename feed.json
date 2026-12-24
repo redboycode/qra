@@ -1,6 +1,12 @@
 {
-  "generated_at": "2026-12-24T08:14:16.774920+00:00",
+  "generated_at": "2026-12-24T16:06:09.325098+00:00",
   "items": [
+    {
+      "title": "G-Research 2026 PhD prize winners: ETH Analytics Club",
+      "link": "https://www.gresearch.com/news/g-research-2026-phd-prize-winners-eth/",
+      "source": "G-Research",
+      "published": "2026-12-24T12:16:35+00:00"
+    },
     {
       "title": "Reflections on NeurIPS 2026 in Sydney",
       "link": "https://www.imc.com/us/articles/reflections-on-neurips-2026-in-sydney",
@@ -3522,12 +3528,6 @@
       "link": "https://www.gresearch.com/news/un-pivot-sorted-groups-and-many-bug-fixes-celebrating-the-first-spark-3-4-release/",
       "source": "G-Research",
       "published": "2023-03-21T06:48:05+00:00"
-    },
-    {
-      "title": "G-Research Quant Finance Workshop, Leuven",
-      "link": "https://www.gresearch.com/news/g-research-quant-finance-workshop-leuven/",
-      "source": "G-Research",
-      "published": "2023-03-14T13:40:05+00:00"
     },
     {
       "title": "Modeling Equities Returns: The Linear Case",
