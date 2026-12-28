@@ -1,9 +1,21 @@
 {
-  "generated_at": "2026-12-28T09:18:29.103459+00:00",
+  "generated_at": "2026-12-28T20:35:38.401146+00:00",
   "items": [
+    {
+      "title": "Four Models for Vertical AI",
+      "link": "https://tower-research.com/four-models-for-vertical-ai/",
+      "source": "Tower Research",
+      "published": "2026-12-28T13:30:00+00:00"
+    },
     {
       "title": "A Map of JavaScript and WebAssembly",
       "link": "https://www.meninderpurewal.com/2026/12/27/javascript-and-webassembly-map.html",
+      "source": "Mike Purewal",
+      "published": "2026-12-27T00:00:00+00:00"
+    },
+    {
+      "title": "A Map of the Application Stack",
+      "link": "https://www.meninderpurewal.com/2026/12/27/application-stack-map.html",
       "source": "Mike Purewal",
       "published": "2026-12-27T00:00:00+00:00"
     },
